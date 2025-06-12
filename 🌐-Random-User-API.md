@@ -57,7 +57,7 @@ fun ApiUser.toUser(): User {
 
 Bei der Konversion wird das Passwort mit einem zuvor generierten Salt gehasht.
 
-Dieser Prozess wird von dem Util _**[SecurityUtils](Test)**_ gehandhabt.
+Dieser Prozess wird von dem Util _**[SecurityUtils](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%94%91-Security-Utils)**_ gehandhabt.
 
 ## 👾 Retrofit Client
 
