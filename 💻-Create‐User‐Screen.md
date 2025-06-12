@@ -126,4 +126,4 @@ _Zum Beispiel: m4X.Mustermann@mustermail.de_
 
 Zum Schluss muss der User noch in der Datenbank angelegt werden.
 
-Hierfür werden erstmal alle Parameter des _**[Users](test)**_ befüllt und zum Schluss wird dieser User mit der Funktion _**[insertAll()](Test)**_ in die Datenbank eingefügt.
+Hierfür werden erstmal alle Parameter des _**[Users](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%91%A4-User)**_ befüllt und zum Schluss wird dieser User mit der Funktion _**[insertAll()](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%93%A6-UserDao)**_ in die Datenbank eingefügt.
