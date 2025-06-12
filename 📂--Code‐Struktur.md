@@ -3,7 +3,7 @@ Auf dieser Seite wird die Architektur und der Quellcode näher beleuchtet.
 
 ## 📚 Inhaltsverzeichnis
 
-### 🎯 [Main Activity](https://github.com/FRRRST/RandomUserApp/wiki/Main-Activity)
+### 🎯 [Main Activity](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%8E%AF-Main-Activity)
 
 Hier wird erläutert, wie MainActivity funktioniert
 
