@@ -39,7 +39,7 @@ qrBitmap?.let {
 
 Die abgebildeten Userdaten befinden sich eigentlich in einer Box.
 
-Wenn man sich im Admin Modus befindet und diese Box anklickt, wird das Popup zum editieren der Userdaten angezeigt.
+Wenn man sich im [Admin Modus](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%8E%8F-Admin-State) befindet und diese Box anklickt, wird das Popup zum editieren der Userdaten angezeigt.
 
 Dieses Popup ist eigentlich fast genauso aufgebaut, wie der _**[Create-User-Screen](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%92%BB-Create%E2%80%90User%E2%80%90Screen)**_.
 
