@@ -8,7 +8,7 @@ Alle Userdaten werden in einer lokalen SQLite Datenbank gespeichert.
 
 ## :books: Inhaltverzeichnis
 
-### :iphone: 1. [Nutzung](https://github.com/FRRRST/RandomUserApp/wiki/Nutzung)
+### :iphone: [1. Nutzung](https://github.com/FRRRST/RandomUserApp/wiki/Nutzung)
 Anleitung zur Nutzung der Features der App
 
 ### :open_file_folder: 2. Code-Struktur
