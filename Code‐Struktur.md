@@ -7,7 +7,7 @@ Auf dieser Seite wird die Architektur und der Quellcode näher beleuchtet.
 
 Hier wird erläutert, wie MainActivity funktioniert
 
-### 📱 Screens
+### 📱 [Screens](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%93%B1-Screens)
 
 Hier wird der Code der einzelnen Screens genauer durchleuchtet
 
