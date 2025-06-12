@@ -11,11 +11,11 @@ LaunchedEffect(userId) {
 }
 ```
 
-Die User ID erhält dieser Screen durch _**[Main Activity](https://github.com/FRRRST/RandomUserApp/wiki/Main-Activity)**_.
+Die User ID erhält dieser Screen durch _**[Main Activity](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%8E%AF-Main-Activity)**_.
 
 ## 📷 QR-Code Generierung
 
-Um einen QR-Code zu generieren, wird eine Bitmap aus dem Util _**[QRGenerator](Test)**_ geholt:
+Um einen QR-Code zu generieren, wird eine Bitmap aus dem Util _**[QRGenerator](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%8F%AD-QR%E2%80%90Generator)**_ geholt:
 
 ```kotlin
 val qrBitmap = QRGenerator.generateQRCode(user?.id.toString())
