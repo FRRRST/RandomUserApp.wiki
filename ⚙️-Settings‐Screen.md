@@ -43,7 +43,7 @@ Der einzige Unterschied zwischen den Popups ist der _**onConfirm{}**_ Parameter.
 
 ## 📂 Datenbank befüllen
 
-Wenn das onConfirm{} Event des Popups ausgelöst wurde, startet eine Coroutine, in der die [_**fillDatabase(count: Int, dao: UserDao) {}**_](test) Funktion der _**RandomUserApi**_ aufgerufen wird:
+Wenn das onConfirm{} Event des Popups ausgelöst wurde, startet eine Coroutine, in der die [_**fillDatabase(count: Int, dao: UserDao) {}**_](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%8C%90-Random-User-API) Funktion der _**RandomUserApi**_ aufgerufen wird:
 
 ```kotlin
 CoroutineScope(Dispatchers.IO).launch {
@@ -65,7 +65,7 @@ CoroutineScope(Dispatchers.IO).launch {
 
 ## 📁 Datenbank leeren
 
-Wenn das onConfirm{} Event des Popups ausgelöst wurde, startet eine Coroutine, in der die [_**clearDatabase(dao: UserDao**_](test) Funktion der _**RandomUserApi**_ aufgerufen wird:
+Wenn das onConfirm{} Event des Popups ausgelöst wurde, startet eine Coroutine, in der die [_**clearDatabase(dao: UserDao**_](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%8C%90-Random-User-API) Funktion der _**RandomUserApi**_ aufgerufen wird:
 
 ```kotlin
 CoroutineScope(Dispatchers.IO).launch {
