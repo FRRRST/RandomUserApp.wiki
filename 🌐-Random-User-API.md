@@ -20,7 +20,20 @@ Außerdem wird an die Anfrage noch die Anzahl der angefragten User angehängt.
 Zunächst gibt es die _**Data Class ApiUser()**_, welches die Struktur der JSON Antwort darstellt:
 
 ```kotlin
-
+fun ApiUser.toUser(): User {
+    val salt = generateSalt()
+    return User(
+        name = "${name.first} ${name.last}",
+        email = email,
+        password = hashPassword(login.password, salt),
+        salt = salt,
+        phoneNumber = phone,
+        address = location.street.name,
+        birthday = formatDate(dob.date),
+        profilePicture = picture.large,
+        qrCode = null
+    )
+}
 ```
 
 Danach wird dieser _**ApiUser**_ in den von der App genutzten **_[User](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%91%A4-User)_** konvertiert:
