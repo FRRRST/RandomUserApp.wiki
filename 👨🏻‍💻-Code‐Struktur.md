@@ -11,7 +11,7 @@ Hier wird erläutert, wie MainActivity funktioniert
 
 Hier wird der Code der einzelnen Screens genauer durchleuchtet
 
-### 💾 Data
+### 💾 [Data](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%92%BE-Data)
 
 Hier wird erklärt wie genau die Daten von der Web-API in die Datenbank kommen
 
