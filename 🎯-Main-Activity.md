@@ -1,4 +1,4 @@
-# 🎯 Main Activity
+# 📓 Einleitung
 Auf dieser Seite wird gezeigt, wie genau alle Composables in Main Activity eingebunden sind und wie die Navigation abläuft.
 
 ## 🔧 Setup
