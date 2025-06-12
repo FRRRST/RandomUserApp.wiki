@@ -32,4 +32,4 @@ for(x in 0 until size) {
 bitmap
 ```
 
-Diese Bitmap wird dann zurückgegeben.
+Diese _**Bitmap**_ wird dann zurückgegeben.
