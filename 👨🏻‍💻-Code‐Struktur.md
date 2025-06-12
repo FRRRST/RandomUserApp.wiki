@@ -1,4 +1,4 @@
-# 👨🏻‍💻 Code-Struktur
+# 📓 Einleitung
 Auf dieser Seite wird die Architektur und der Quellcode näher beleuchtet.
 
 ## 📚 Inhaltsverzeichnis
