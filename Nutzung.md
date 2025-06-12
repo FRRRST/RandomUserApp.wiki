@@ -1,8 +1,8 @@
-# Nutzung der Features
+# 📱  Nutzung der Features
 
 Auf dieser Seite werden sowohl alle Features aufgezählt, sowie die Nutzung dieser Features erklärt.
 
-## Feature Liste
+## 📃 Feature Liste
 * Beziehen von zufälligen Nutzerdaten über eine Web-API
 * Zuweisung eines QR-Codes pro User
 * User Übersicht Screen
@@ -23,14 +23,14 @@ Auf dieser Seite werden sowohl alle Features aufgezählt, sowie die Nutzung dies
 * Sortieren der User auf- und absteigend nach Vor- und Nachnamen
 
 
-## Home-Screen
+## 🏠 Home-Screen
 
 Im Home-Screen hat man die Option einen User manuell anzulegen, zur User Übersicht zu wechseln, in den Kamera-Screen zu springen oder in die Einstellungen zu gehen.
 
 ![image](https://github.com/user-attachments/assets/494ddbfb-4ca3-4b15-bba6-5c529f26ea2e)
 > Der Home-Screen
 
-## Settings-Screen
+## ⚙️ Settings-Screen
 
 Im Settings-Screen kann unter anderem eine beliebige Anzahl an zufälligen Usern über eine Web-API zu beziehen.
 
@@ -42,7 +42,7 @@ Zudem kann man auch die Datenbank leeren und in den Admin Modus wechseln.
 ![image](https://github.com/user-attachments/assets/0630d14f-3a14-458f-a8d8-28772fa3e82a)
 > Der Settings-Screen
 
-## Kamera-Screen
+## 📷 Kamera-Screen
 
 Im Kamera-Screen kann man QR-Codes der User einscannen.
 
@@ -53,7 +53,7 @@ Man kann dieses Panel anklicken, um zur Detailseite des Users zu gelangen.
 ![image](https://github.com/user-attachments/assets/c8ed3d6e-760c-4b27-8afe-ee82f0f11afe)
 > QR-Scanner Panel
 
-## User manuell anlegen
+## 💻 User manuell anlegen
 
 Über diesen Screen kann man ein Formular ausfüllen, um einen User manuell anzulegen.
 
@@ -65,7 +65,7 @@ Damit die Tastatur das Formular nicht überdeckt, kann man über den "Weiter" Kn
 ![image](https://github.com/user-attachments/assets/5f26bb7d-dc47-44f7-ae22-6f8316514f13)
 > Knopf zum Weiterspringen
 
-## User Übersicht
+## 📋 User Übersicht
 
 In der User Übersicht hat man die Möglichkeit alle User einzusehen, nach bestimmten Usern zu suchen und nach Usern zu sortieren.
 
@@ -77,7 +77,7 @@ Wenn man auf einen User klickt, gelangt man zur Detailseite.
 ![image](https://github.com/user-attachments/assets/d2e5d554-605e-4784-ba3e-6772dd67b280)
 > Sortierung
 
-## User Details
+## 🔍 User Details
 In den User Details kann man die öffentlichen Userinformationen, sowie den QR-Code einsehen.
 
 ![image](https://github.com/user-attachments/assets/dcf1f6d4-822d-481f-a2d9-c89c8aeb7a50)
