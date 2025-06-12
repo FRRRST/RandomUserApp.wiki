@@ -15,6 +15,6 @@ Hier wird der Code der einzelnen Screens genauer durchleuchtet
 
 Hier wird erklärt wie genau die Daten von der Web-API in die Datenbank kommen
 
-### 📙 Utils 
+### 📙 [Utils](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%93%99-Utils) 
 
 Hier werden noch einige Utilities vorgestellt
