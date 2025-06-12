@@ -43,7 +43,7 @@ val fontSizeSmall = 14
 
 ## 🏗️ Scaffold
 
-Im Scaffold wurde eine topBar definiert, die in der App den Titel abbilden soll.
+Im Scaffold wurde eine _**topBar**_ definiert, die in der App den Titel abbilden soll.
 
 Hierfür wurde der _**topBar**_ ein _**Column**_ gegeben, da eine _**TopAppBar**_ den Text in der zweiten Zeile abgeschnitten hätte:
 
@@ -82,7 +82,7 @@ Scaffold(
 
 ## 🖱️ Buttons
 
-Innerhalb des Scaffolds, sind 3 Knöpfe zur Navigation definiert.
+Innerhalb des _**Scaffolds**_, sind 3 Knöpfe zur Navigation definiert.
 
 Jeder Knopf ist genau gleicht aufgebaut:
 
@@ -100,9 +100,9 @@ Button(
 )
 ```
 
-In dem onClick Parameter wird die nächste Route an den navController weitergegeben.
+In dem _**onClick**_ Parameter wird die nächste Route an den _**navController**_ weitergegeben.
 
-Es werden dann noch die Farben, sowie die Modifier konfiguriert.
+Es werden dann noch die Farben, sowie die _**Modifier**_ konfiguriert.
 
 Das einzige, was sich bei den Knöpfen unterscheidet ist die Route und der Text des Knopfes.
 
@@ -110,7 +110,7 @@ Das einzige, was sich bei den Knöpfen unterscheidet ist die Route und der Text 
 
 Um in die Einstellungen zu kommen, muss der User einen Hyperlink anklicken.
 
-Hierfür wurde buildAnnotatedString {} genutzt, welcher einer val annotatedText zugewiesen wird:
+Hierfür wurde _**buildAnnotatedString {}**_ genutzt, welcher einer val _**annotatedText**_ zugewiesen wird:
 ```kotlin
 val annotatedText = buildAnnotatedString {
     pushStringAnnotation(tag = "SETTINGS", annotation = "settings")
