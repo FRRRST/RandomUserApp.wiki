@@ -8,8 +8,8 @@ Alle Userdaten werden in einer lokalen SQLite Datenbank gespeichert.
 
 ## 📚 Inhaltverzeichnis
 
-### 📱 [1. Nutzung](https://github.com/FRRRST/RandomUserApp/wiki/Nutzung)
+### 📱 [Nutzung](https://github.com/FRRRST/RandomUserApp/wiki/Nutzung)
 Anleitung zur Nutzung der Features der App
 
-### 📂 2. [Code-Struktur](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%93%82--Code%E2%80%90Struktur)
+### 📂 [Code-Struktur](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%93%82--Code%E2%80%90Struktur)
 Erläuterung der Architektur und des Quellcodes
