@@ -1,4 +1,4 @@
-# 📱  Nutzung der Features
+# 📓 Einleitung
 
 Auf dieser Seite werden sowohl alle Features aufgezählt, sowie die Nutzung dieser Features erklärt.
 
