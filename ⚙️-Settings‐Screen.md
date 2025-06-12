@@ -87,7 +87,7 @@ CoroutineScope(Dispatchers.IO).launch {
 
 ## 💼 Admin Modus
 
-Sobald man den zugehörigen Knopf betätigt, wird die _**isAdmin**_ Flag des _**[AdminState](test)**_ Utils geändert:
+Sobald man den zugehörigen Knopf betätigt, wird die _**isAdmin**_ Flag des _**[AdminState](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%8E%8F-Admin-State)**_ Utils geändert:
 
 ```kotlin
 onClick = {
