@@ -13,3 +13,8 @@ Anleitung zur Nutzung der Features der App
 
 ### 📂 [Code-Struktur](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%93%82--Code%E2%80%90Struktur)
 Erläuterung der Architektur und des Quellcodes
+
+---
+
+Projektbericht: 
+[VR, AR & Mobile Development_Projektbericht_Csongor Olah.pdf](https://github.com/user-attachments/files/20715252/VR.AR.Mobile.Development_Projektbericht_Csongor.Olah.pdf)
