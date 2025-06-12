@@ -12,7 +12,7 @@ Damit _**Room**_ weiß welche Tabelle zur Datenbank gehört, wird dies hier defi
 @Database(entities = [User::class], version = 2)
 ```
 
-Die Klasse _**AppDatabase**_ erbt von _**RoomDatabase**_ und diese Klasse erhält auch Zugriff auf _**[UserDao](test)**_:
+Die Klasse _**AppDatabase**_ erbt von _**RoomDatabase**_ und diese Klasse erhält auch Zugriff auf _**[UserDao](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%93%A6-UserDao)**_:
 
 ```kotlin
 abstract class AppDatabase: RoomDatabase() {abstract fun userDao(): UserDao}
