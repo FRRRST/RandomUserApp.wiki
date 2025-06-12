@@ -5,8 +5,16 @@ Auf dieser Seite wird die Architektur und der Quellcode näher beleuchtet.
 
 ### 🎯 MainActivity
 
+Hier wird erläutert, wie MainActivity funktioniert
+
 ### 📱 Screens
+
+Hier wird der Code der einzelnen Screens genauer durchleuchtet
 
 ### 💾 Data
 
+Hier wird erklärt wie genau die Daten von der Web-API in die Datenbank kommen
+
 ### 📙 Utils 
+
+Hier werden noch einige Utilities vorgestellt
