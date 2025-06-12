@@ -6,5 +6,5 @@ Hier wird näher beleuchtet, wie die Funktionen, die den Datenfluss von der Web-
 ### 🔒 Datenbank
 Hier wird es um alle Funktionen gehen, welche die Datenbank betreffen.
 
-### 🌐 RandomUserAPI
+### 🌐 Random User API
 Hier geht es um die API und den Umgang mit der JSON Antwort.
