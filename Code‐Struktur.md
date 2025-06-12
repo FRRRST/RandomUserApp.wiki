@@ -3,7 +3,7 @@ Auf dieser Seite wird die Architektur und der Quellcode näher beleuchtet.
 
 ## 📚 Inhaltsverzeichnis
 
-### 🎯 MainActivity
+### 🎯 Main Activity
 
 Hier wird erläutert, wie MainActivity funktioniert
 
