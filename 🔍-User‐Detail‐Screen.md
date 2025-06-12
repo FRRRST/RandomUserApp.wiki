@@ -43,7 +43,7 @@ Wenn man sich im Admin Modus befindet und diese Box anklickt, wird das Popup zum
 
 Dieses Popup ist eigentlich fast genauso aufgebaut, wie der _**[Create-User-Screen](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%92%BB-Create%E2%80%90User%E2%80%90Screen)**_.
 
-Diesmal wird der User aber nicht neu in die Datenbank eingefügt, sondern sein bestehender User wird mit dem Util _**[UserDao](Test)**_ aktualisiert:
+Diesmal wird der User aber nicht neu in die Datenbank eingefügt, sondern sein bestehender User wird mit dem Util _**[UserDao](https://github.com/FRRRST/RandomUserApp/wiki/%F0%9F%93%A6-UserDao)**_ aktualisiert:
 
 ```kotlin
 CoroutineScope(Dispatchers.IO).launch {
