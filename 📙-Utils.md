@@ -8,7 +8,7 @@ Hier werden die Implementierungen aller Utilities behandelt.
 
 Hier geht es um die globale Flag Admin State.
 
-### 📷 QR-Code
+### 📸 QR-Code
 
 Hier geht es um die Utilities für die QR-Code Generierung und Handhabung.
 
